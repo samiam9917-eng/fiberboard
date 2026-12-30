@@ -13,3 +13,4 @@ Running count sheet. Updated 2026-12-30.
 | 7 | LC Fiber Optic Cleaner Pen 1.25mm | 11 | IN-010, Made in China |
 | 8 | Optical Connector Cleaner (SC FC ST D4 MU LC MT DIN) | 4 | Green cassette style |
 | 9 | 1/2 in x 100 ft black Velcro | 3 | |
+| 10 | 1/2 in x 75 ft black Velcro | 15 | |
