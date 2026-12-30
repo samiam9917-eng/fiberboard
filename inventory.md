@@ -12,3 +12,5 @@ Running count sheet. Updated 2026-12-30.
 | 6 | Black Velcro | 16 | |
 | 7 | Black Velcro | 17 | |
 | 8 | Black Velcro | 18 | |
+| 9 | Panduit NetKey NKFPX1BN1NKM001 OM3 12 Fiber 900um Buffered Pigtail Set LC 1 Meter | 11 | QC #101198939004, Made in China |
+| 10 | QTBLY 1/2 IN x 100 FT Hook & Loop Roll | 3 | X003YD4345, Made in China |
