@@ -15,3 +15,4 @@ Running count sheet. Updated 2026-12-30.
 | 9 | 1/2 in x 100 ft black Velcro | 3 | |
 | 10 | 1/2 in x 75 ft black Velcro | 15 | |
 | 11 | SKALON 8" black cable ties (1000 pcs pack) | 17 | B09PH29NYS, Made in China |
+| 12 | HUASU multi-purpose white cable ties packs | 12 | UL certified Type 21, Made in China |
