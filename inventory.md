@@ -8,6 +8,7 @@ Running count sheet. Updated 2026-12-30.
 | 2 | Black electrical tape | 20 | |
 | 3 | White electrical tape | 23 | |
 | 4 | Red tie Velcro | 15 | |
-| 5 | Black Velcro | | qty TBD |
-| 6 | | 16 | unassigned |
-| 7 | | 17 | unassigned |
+| 5 | Black Velcro | 15 | |
+| 6 | Black Velcro | 16 | |
+| 7 | Black Velcro | 17 | |
+| 8 | Black Velcro | 18 | |
