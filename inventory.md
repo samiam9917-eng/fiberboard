@@ -14,3 +14,4 @@ Running count sheet. Updated 2026-12-30.
 | 8 | Optical Connector Cleaner (SC FC ST D4 MU LC MT DIN) | 4 | Green cassette style |
 | 9 | 1/2 in x 100 ft black Velcro | 3 | |
 | 10 | 1/2 in x 75 ft black Velcro | 15 | |
+| 11 | SKALON 8" black cable ties (1000 pcs pack) | 17 | B09PH29NYS, Made in China |
