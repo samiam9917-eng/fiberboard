@@ -18,3 +18,4 @@ Running count sheet. Updated 2026-12-30.
 | 12 | Alex Tech 1inch 25ft black split sleeving | 1 | X001UFL4XR, Made in China |
 | 13 | Elanor Travel Spray Bottle Pack 2 - 60ml | 6 | Simply, Splendid |
 | 14 | Jonard Tools CST-1900 Round Cable Strip & Ring Tool | 2 | 3/16" to 1 1/8" cables |
+| 15 | Jonard Tools 1" Coax Cable Cutter | 2 | Cuts up to 1" hard line coax and larger fiber |
